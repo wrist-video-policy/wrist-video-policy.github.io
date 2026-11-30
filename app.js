@@ -27,8 +27,7 @@ const tasks = {
     {title: 'Put the rubik’s cube on the plate', file: 'piper-demo-pick-rubik-cube'},
     {title: 'Stack the cups', file: 'piper-demo-stack-cups'},
     {title: 'Put the green cube into the bowl', file: 'piper-demo-put-green-cube'},
-    {title: 'Put the red cube into the bowl', file: 'piper-demo-put-red-cube-recovery'},
-    {title: 'Put the vegetable on the bread', file: 'piper-demo-put-vegetable-2'}
+    {title: 'Put the red cube into the bowl', file: 'piper-demo-put-red-cube-recovery'}
   ],
   galaxea: [
     {title: 'Open the washing machine door', file: 'galaxea-door-soft-background'},
